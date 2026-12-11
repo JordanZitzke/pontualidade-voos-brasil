@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Projeto: dados brutos são baixados pelo pipeline, não versionados
+data/raw/*
+!data/raw/.gitkeep
