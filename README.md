@@ -42,4 +42,38 @@ Python · pandas · PostgreSQL · SQL · Docker · Jupyter · Streamlit
 
 ## Como rodar
 
+**Pré-requisitos:** [Python 3.11+](https://www.python.org/downloads/), [Git](https://git-scm.com/) e Docker com Compose ([Docker Engine](https://docs.docker.com/engine/install/) no Linux, [Docker Desktop](https://docs.docker.com/desktop/) no Windows).
+Passo a passo da instalação e problemas comuns: [docs/ambiente.md](docs/ambiente.md).
+
+**1. Clonar e criar o ambiente Python**
+
+```bash
+git clone https://github.com/<usuario>/pontualidade-voos-brasil.git
+cd pontualidade-voos-brasil
+```
+
+| Linux / macOS | Windows (PowerShell) |
+|---|---|
+| `python3 -m venv .venv` | `py -m venv .venv` |
+| `source .venv/bin/activate` | `.venv\Scripts\Activate.ps1` |
+
+```bash
+pip install -r requirements.txt
+```
+
+**2. Configurar as variáveis e subir o banco**
+
+| Linux / macOS | Windows (PowerShell) |
+|---|---|
+| `cp .env.example .env` | `copy .env.example .env` |
+
+Edite o `.env` e troque a senha. Depois:
+
+```bash
+docker compose up -d
+docker compose ps        # aguarde o status "(healthy)"
+```
+
+**3. Pipeline de dados**
+
 [em andamento]
