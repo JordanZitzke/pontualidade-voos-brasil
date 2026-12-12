@@ -1,0 +1,9 @@
+# Dependências diretas do projeto (Python 3.11).
+# Instalar com: pip install -r requirements.txt
+
+pandas==3.1.2
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+pyarrow==26.0.1
+jupyterlab==4.6.7
+streamlit==1.68.0
