@@ -11,13 +11,12 @@ dentro de uma transação. Rodar duas vezes dá o mesmo resultado; se falhar no 
 """
 
 import csv
-import os
 from pathlib import Path
 
 import psycopg
-from dotenv import load_dotenv
 
-RAIZ = Path(__file__).resolve().parent.parent
+from banco import RAIZ, conectar
+
 PASTA_DADOS = RAIZ / "data" / "raw" / "vra"
 TABELA = "raw.vra"
 
@@ -46,17 +45,6 @@ COLUNAS_CSV = [
     "Situação Chegada",
     "Codeshare",
 ]
-
-
-def conectar() -> psycopg.Connection:
-    load_dotenv(RAIZ / ".env")
-    return psycopg.connect(
-        host=os.environ["POSTGRES_HOST"],
-        port=os.environ["POSTGRES_PORT"],
-        dbname=os.environ["POSTGRES_DB"],
-        user=os.environ["POSTGRES_USER"],
-        password=os.environ["POSTGRES_PASSWORD"],
-    )
 
 
 def criar_tabela(conn: psycopg.Connection) -> None:
