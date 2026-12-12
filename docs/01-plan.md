@@ -15,7 +15,7 @@ Aqui fica o que foi decidido **antes** de olhar os dados: o problema, quem decid
 
 ## 2. Pergunta SMART
 
-> Nas rotas domésticas de maior movimento, nos últimos 24 meses, quais combinações de **companhia × faixa de horário × aeroporto** têm a maior taxa de pontualidade na chegada, para orientar a política de compra de passagens corporativas?
+> Nas rotas domésticas de maior movimento, entre janeiro e outubro de 2026, quais combinações de **companhia × faixa de horário × aeroporto** têm a maior taxa de pontualidade na chegada, para orientar a política de compra de passagens corporativas?
 
 | Letra | Onde está na pergunta |
 |---|---|
@@ -23,7 +23,7 @@ Aqui fica o que foi decidido **antes** de olhar os dados: o problema, quem decid
 | **M**easurable (mensurável) | Taxa de pontualidade na chegada |
 | **A**ction-oriented (orientada à ação) | Política de compra de passagens |
 | **R**elevant (relevante) | Compromissos perdidos por atraso |
-| **T**ime-bound (com prazo) | Últimos 24 meses |
+| **T**ime-bound (com prazo) | Janeiro a outubro de 2026 |
 
 ## 3. Métricas
 
@@ -58,16 +58,17 @@ Afirmações testáveis. Podem ser confirmadas ou derrubadas pelos dados.
 
 - **Entra:** voos regulares domésticos de passageiros nas 10 rotas entre capitais com mais voos (definidas na exploração dos dados).
 - **Fica de fora:** voos internacionais, de carga e fretamentos.
-- **Período:** 24 meses, para observar cada estação do ano duas vezes.
+- **Período:** janeiro a outubro de 2026 (último mês publicado pela ANAC na coleta). Dados de outros anos não entram na análise; só podem ser consultados para conferir correções em dados de 2026.
 
 ## 6. Dados
 
-- **Fonte:** ANAC — base VRA (Voo Regular Ativo), arquivos mensais. *[confirmar disponibilidade e formato no início do Analyze]*
+- **Fonte:** ANAC — base VRA (Voo Regular Ativo), um CSV por mês em `https://siros.anac.gov.br/siros/registros/diversos/vra/<ano>/VRA_<ano>_<mês>.csv` (UTF-8, separador `;`, ~25 MB/mês). Licença CC-BY. Download: `pipeline/download_vra.py`.
 
 ## 7. Limitações conhecidas
 
 - A base não tem **preço da passagem**: a análise mostra confiabilidade; o gestor pesa contra o preço.
 - O resultado descreve o passado; mudanças de malha das companhias podem alterar o cenário.
+- **Um ano só, sem novembro e dezembro:** cada mês aparece uma vez, então não dá para separar o efeito da estação do efeito de 2026; a alta temporada de fim de ano fica de fora.
 
 ## 8. Critério de sucesso do projeto
 

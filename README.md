@@ -76,4 +76,8 @@ docker compose ps        # aguarde o status "(healthy)"
 
 **3. Pipeline de dados**
 
-[em andamento]
+```bash
+python pipeline/download_vra.py     # baixa jan a out/2026 da ANAC para data/raw/vra/ (~270 MB)
+```
+
+[próximas etapas em andamento]
