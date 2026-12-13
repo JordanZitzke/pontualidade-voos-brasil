@@ -79,7 +79,7 @@ docker compose ps        # aguarde o status "(healthy)"
 ```bash
 python pipeline/download_vra.py     # baixa jan a out/2026 da ANAC para data/raw/vra/ (~270 MB)
 python pipeline/carga_raw.py        # copia os CSVs para o schema raw do PostgreSQL
-python pipeline/executar_sql.py     # cria as camadas seguintes (staging, ...) a partir de pipeline/sql/
+python pipeline/executar_sql.py     # cria staging, limpeza e marts a partir de pipeline/sql/
 python pipeline/relatorio_qualidade.py   # atualiza docs/qualidade-dos-dados.md (funil de limpeza)
 ```
 
