@@ -34,7 +34,7 @@ pontualidade = voos que chegaram com atraso ≤ 15 min ÷ voos programados
 ```
 
 - **Chegada, não partida:** para quem viaja, o custo é chegar tarde ao compromisso; um voo pode sair atrasado e recuperar tempo no ar.
-- **15 minutos:** padrão internacional de pontualidade (*on-time performance*), o que permite comparar com outros estudos.
+- **15 minutos:** padrão internacional de pontualidade (*on-time performance*), o que permite comparar com outros estudos. A classificação da ANAC na base usa 30 min; o limite de 30 min entra como **análise de sensibilidade** (decisão 16).
 - **Cancelamentos:** decisão por **análise de sensibilidade**: calcular com e sem cancelamentos e verificar se o ranking muda (ver `decisoes.md`).
 
 **Métricas de apoio**

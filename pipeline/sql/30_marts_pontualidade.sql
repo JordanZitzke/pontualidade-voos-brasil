@@ -8,6 +8,7 @@
 --
 -- Regras de negócio (docs/decisoes.md):
 --   pontual         = chegou com atraso <= 15 min                      [decisão 3]
+--   pontual_30      = atraso <= 30 min, só para sensibilidade           [decisão 16]
 --   rota            = par de capitais com sentido (ida ≠ volta)        [decisões 13 e 14]
 --   faixa de horário = pela partida prevista, horário de Brasília      [decisão 15]
 --
@@ -68,6 +69,7 @@ SELECT
     count(*) FILTER (WHERE situacao_voo = 'REALIZADO')               AS voos_realizados,
     count(*) FILTER (WHERE situacao_voo = 'CANCELADO')               AS voos_cancelados,
     count(*) FILTER (WHERE atraso_chegada_min <= 15)                 AS voos_pontuais,
+    count(*) FILTER (WHERE atraso_chegada_min <= 30)                 AS voos_pontuais_30,
     count(*) FILTER (WHERE atraso_chegada_min > 60)                  AS voos_atraso_60,
     count(*) FILTER (WHERE atraso_suspeito)                          AS voos_atraso_suspeito
 FROM voos
