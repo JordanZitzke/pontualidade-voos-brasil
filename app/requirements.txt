@@ -1,0 +1,10 @@
+# Dependências só do dashboard, usadas no deploy (Streamlit Community Cloud).
+# O Cloud procura primeiro este arquivo, na pasta do app; o requirements.txt da raiz
+# continua sendo o do projeto inteiro (pipeline, notebooks e dashboard).
+# Versões iguais às do requirements.txt da raiz.
+
+streamlit==1.68.0
+pandas==3.1.2
+pyarrow==26.0.1
+altair==6.4.0
+numpy==2.4.6
