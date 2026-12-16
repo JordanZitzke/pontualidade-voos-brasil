@@ -9,7 +9,7 @@
   "finding": "O horário pesa mais que a companhia: voos da manhã cedo chegam no horário em 87,7% das vezes, contra 74,1% à noite, em 20 de 20 sentidos de rota. A pior combinação é LATAM em Guarulhos (70,8%).",
   "recommendation": "Comprar voos da manhã cedo, por Congonhas ou Santos Dumont, e evitar LATAM em Guarulhos. Escolher a melhor combinação de cada rota eleva a pontualidade em 15 p.p. na rota típica.",
   "stack": ["Python", "SQL", "PostgreSQL", "Docker", "pandas", "Streamlit", "Altair", "matplotlib", "Jupyter"],
-  "links": { "repo": "", "dashboard": "https://pontualidade-voos.streamlit.app", "api": "" },
+  "links": { "repo": "", "dashboard": "https://pontualidade-voos-brasil.streamlit.app", "api": "" },
   "cover": {
     "type": "bar",
     "data": "charts/atraso_por_horario.csv",

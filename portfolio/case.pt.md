@@ -45,7 +45,7 @@ A pergunta: **nas rotas domésticas de maior movimento, entre janeiro e outubro 
 
 <!-- chart:ganho -->
 
-O [dashboard](https://pontualidade-voos.streamlit.app) mostra a recomendação de cada rota, com filtros de companhia, período e limite de 15 ou 30 min.
+O [dashboard](https://pontualidade-voos-brasil.streamlit.app) mostra a recomendação de cada rota, com filtros de companhia, período e limite de 15 ou 30 min.
 
 **Limitações.**
 

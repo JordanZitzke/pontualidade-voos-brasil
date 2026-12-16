@@ -1,6 +1,6 @@
 # Pontualidade dos voos domésticos no Brasil
 
-[![Abrir o dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pontualidade-voos.streamlit.app)
+[![Abrir o dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pontualidade-voos-brasil.streamlit.app)
 
 **Pergunta de negócio:** nas 10 rotas entre capitais com mais voos, qual combinação de companhia, horário e aeroporto um gestor de viagens deve comprar para o funcionário chegar no horário?
 
@@ -82,7 +82,7 @@ Python · pandas · SQL · PostgreSQL · Docker · Jupyter · matplotlib · Stre
 **Pré-requisitos:** [Python 3.11+](https://www.python.org/downloads/), [Git](https://git-scm.com/) e Docker com Compose ([Docker Engine](https://docs.docker.com/engine/install/) no Linux, [Docker Desktop](https://docs.docker.com/desktop/) no Windows).
 Passo a passo da instalação e problemas comuns: [docs/ambiente.md](docs/ambiente.md).
 
-> Só quer ver o resultado? Abra o [dashboard](https://pontualidade-voos.streamlit.app). Para rodar só o dashboard localmente, pule para o passo 5: os dados exportados já estão no repositório.
+> Só quer ver o resultado? Abra o [dashboard](https://pontualidade-voos-brasil.streamlit.app). Para rodar só o dashboard localmente, pule para o passo 5: os dados exportados já estão no repositório.
 
 **1. Clonar e criar o ambiente Python**
 
