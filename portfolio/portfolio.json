@@ -1,0 +1,72 @@
+{
+  "slug": "pontualidade-voos-brasil",
+  "title": "Pontualidade dos voos domésticos no Brasil",
+  "track": "analytics",
+  "status": "done",
+  "progress": "",
+  "question": "Nas 10 rotas entre capitais com mais voos, qual combinação de companhia, horário e aeroporto um gestor de viagens deve comprar para o funcionário chegar no horário?",
+  "summary": "Pipeline de dados da ANAC (PostgreSQL), testes de hipótese e dashboard com a recomendação de compra rota por rota.",
+  "finding": "O horário pesa mais que a companhia: voos da manhã cedo chegam no horário em 87,7% das vezes, contra 74,1% à noite, em 20 de 20 sentidos de rota. A pior combinação é LATAM em Guarulhos (70,8%).",
+  "recommendation": "Comprar voos da manhã cedo, por Congonhas ou Santos Dumont, e evitar LATAM em Guarulhos. Escolher a melhor combinação de cada rota eleva a pontualidade em 15 p.p. na rota típica.",
+  "stack": ["Python", "SQL", "PostgreSQL", "Docker", "pandas", "Streamlit", "Altair", "matplotlib", "Jupyter"],
+  "links": { "repo": "", "dashboard": "https://pontualidade-voos.streamlit.app", "api": "" },
+  "cover": {
+    "type": "bar",
+    "data": "charts/atraso_por_horario.csv",
+    "x": "faixa",
+    "y": "atraso",
+    "highlight": "Manhã cedo (6h–9h)"
+  },
+  "charts": [
+    {
+      "id": "horario",
+      "title": "Voos da manhã cedo atrasam metade do que os da noite",
+      "subtitle": "% de voos que chegam com mais de 15 min de atraso ou são cancelados, por horário de partida",
+      "type": "barX",
+      "data": "charts/atraso_por_horario.csv",
+      "x": "atraso",
+      "y": "faixa",
+      "highlight": "Manhã cedo (6h–9h)",
+      "format": "percent",
+      "source": "ANAC — Voo Regular Ativo (VRA), jan–out/2026, 10 rotas entre capitais com mais voos (193.618 voos)"
+    },
+    {
+      "id": "aeroporto",
+      "title": "LATAM em Guarulhos é a combinação menos pontual de São Paulo",
+      "subtitle": "% de voos que chegam no horário (até 15 min), por companhia e aeroporto de São Paulo",
+      "type": "barX",
+      "data": "charts/pontualidade_sp_companhia_aeroporto.csv",
+      "x": "pontualidade",
+      "y": "combinacao",
+      "highlight": "LATAM · Guarulhos",
+      "format": "percent",
+      "source": "ANAC — Voo Regular Ativo (VRA), jan–out/2026, 10 rotas entre capitais com mais voos"
+    },
+    {
+      "id": "companhia",
+      "title": "Na mesma rota e horário, Gol e Azul chegam no horário mais vezes que a LATAM",
+      "subtitle": "% das comparações (mesmo mês, rota e faixa de horário, ≥ 20 voos de cada) em que a 1ª companhia foi mais pontual; 50% = empate",
+      "type": "barX",
+      "data": "charts/comparacao_pareada_companhias.csv",
+      "x": "vitorias",
+      "y": "comparacao",
+      "highlight": "Gol vence LATAM",
+      "format": "percent",
+      "source": "ANAC — Voo Regular Ativo (VRA), jan–out/2026, 10 rotas entre capitais com mais voos"
+    },
+    {
+      "id": "ganho",
+      "title": "Escolher a melhor combinação ganha 15 p.p. de pontualidade na rota típica",
+      "subtitle": "Pontualidade da combinação companhia × horário × aeroportos mais confiável menos a média da rota (≥ 100 voos; escolha pelo limite inferior do IC 95%)",
+      "type": "barX",
+      "data": "charts/ganho_melhor_combinacao_por_rota.csv",
+      "x": "ganho",
+      "y": "rota",
+      "highlight": "São Paulo → Rio de Janeiro",
+      "format": "percent",
+      "source": "ANAC — Voo Regular Ativo (VRA), jan–out/2026, 20 sentidos das 10 rotas entre capitais com mais voos"
+    }
+  ],
+  "featured": true,
+  "order": 4
+}
