@@ -1,0 +1,7 @@
+# Tema do dashboard: claro, com o mesmo azul de destaque dos gráficos (docs/dashboard.md).
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f9"
+textColor = "#191919"

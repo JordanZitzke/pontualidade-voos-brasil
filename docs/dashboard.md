@@ -34,6 +34,6 @@ Layout de referência para o dashboard Streamlit (passo 13). Mockup com números
 - **Sem gráficos de pizza, 3D ou eixo duplo.**
 - **Amostra pequena é sinalizada**: menos de 100 voos ganha `*` e uma nota de cautela, e a tabela de recomendação exige pelo menos 100 voos.
 
-## Dados
+## Dados e cálculos
 
-O dashboard lê **arquivos exportados dos marts** (Parquet), não o banco. Assim funciona no Streamlit Community Cloud sem Postgres. Os cálculos são os mesmos dos notebooks 03 e 04: somar as contagens e só depois dividir.
+O dashboard lê **arquivos exportados dos marts** (Parquet), não o banco. Assim funciona no Streamlit Community Cloud sem Postgres. Os cálculos são os mesmos dos notebooks 03 e 04 (somar as contagens e só depois dividir), com uma diferença: o IC 95% usa Wilson (decisão 19). Por isso alguns ICs do mockup diferem do app na primeira casa decimal.
