@@ -1,0 +1,21 @@
+rota,ganho
+São Paulo → Florianópolis,0.1869
+Recife → São Paulo,0.1814
+São Paulo → Belo Horizonte,0.1795
+Belo Horizonte → São Paulo,0.1744
+Goiânia → São Paulo,0.1685
+São Paulo → Salvador,0.1657
+Porto Alegre → São Paulo,0.1640
+São Paulo → Curitiba,0.1612
+São Paulo → Recife,0.1599
+São Paulo → Brasília,0.1579
+Curitiba → São Paulo,0.1486
+Salvador → São Paulo,0.1474
+São Paulo → Goiânia,0.1463
+Florianópolis → São Paulo,0.1462
+São Paulo → Rio de Janeiro,0.1460
+São Paulo → Porto Alegre,0.1292
+Rio de Janeiro → São Paulo,0.1102
+Brasília → São Paulo,0.1011
+Rio de Janeiro → Brasília,0.0543
+Brasília → Rio de Janeiro,0.0436

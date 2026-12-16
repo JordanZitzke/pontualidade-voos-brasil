@@ -1,0 +1,21 @@
+rota,recomendacao,voos_programados,pontualidade,media_rota
+São Paulo → Florianópolis,Gol · 6h–9h · Congonhas → Florianópolis,314,0.9395,0.7526
+Recife → São Paulo,Gol · 0h–6h · Recife → Congonhas,173,0.9711,0.7897
+São Paulo → Belo Horizonte,Azul · 6h–9h · Congonhas → Confins,407,0.9410,0.7616
+Belo Horizonte → São Paulo,LATAM · 0h–6h · Confins → Congonhas,128,0.9609,0.7866
+Goiânia → São Paulo,Gol · 0h–6h · Goiânia → Congonhas,202,0.9802,0.8117
+São Paulo → Salvador,Gol · 6h–9h · Congonhas → Salvador,445,0.9371,0.7714
+Porto Alegre → São Paulo,LATAM · 0h–6h · Porto Alegre → Congonhas,159,0.9811,0.8171
+São Paulo → Curitiba,LATAM · 6h–9h · Congonhas → Curitiba (Afonso Pena),538,0.9238,0.7626
+São Paulo → Recife,Azul · 9h–12h · Congonhas → Recife,153,0.9412,0.7812
+São Paulo → Brasília,Gol · 6h–9h · Congonhas → Brasília,769,0.9129,0.7550
+Curitiba → São Paulo,LATAM · 0h–6h · Curitiba (Afonso Pena) → Guarulhos,304,0.9638,0.8152
+Salvador → São Paulo,LATAM · 0h–6h · Salvador → Congonhas,387,0.9638,0.8165
+São Paulo → Goiânia,LATAM · 6h–9h · Congonhas → Goiânia,482,0.8983,0.7521
+Florianópolis → São Paulo,LATAM · 6h–9h · Florianópolis → Congonhas,419,0.9427,0.7965
+São Paulo → Rio de Janeiro,Azul · 6h–9h · Congonhas → Santos Dumont,329,0.9392,0.7932
+São Paulo → Porto Alegre,Azul · 6h–9h · Congonhas → Porto Alegre,429,0.9044,0.7753
+Rio de Janeiro → São Paulo,Gol · 6h–9h · Santos Dumont → Congonhas,1138,0.9402,0.8301
+Brasília → São Paulo,LATAM · 6h–9h · Brasília → Congonhas,919,0.9445,0.8434
+Rio de Janeiro → Brasília,Gol · 18h–24h · Santos Dumont → Brasília,296,0.9628,0.9086
+Brasília → Rio de Janeiro,Gol · 18h–24h · Brasília → Santos Dumont,498,0.9538,0.9103
